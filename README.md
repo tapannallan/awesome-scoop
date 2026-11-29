@@ -1930,3 +1930,6 @@ A collection of awesome resource for the scoop package manager for windows
 [https://github.com/pgollangi/scoop-bucket](https://github.com/pgollangi/scoop-bucket)
   * [netselect](https://github.com/pgollangi/scoop-bucket/blob/master/netselect.json)
 
+[https://github.com/karany97/destiny](https://github.com/karany97/destiny)
+  * [destiny-verify](https://github.com/karany97/destiny/blob/main/bucket/destiny-verify.json)
+
