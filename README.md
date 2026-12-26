@@ -1930,3 +1930,11 @@ A collection of awesome resource for the scoop package manager for windows
 [https://github.com/pgollangi/scoop-bucket](https://github.com/pgollangi/scoop-bucket)
   * [netselect](https://github.com/pgollangi/scoop-bucket/blob/master/netselect.json)
 
+[https://github.com/haidood/scoop-chroma-audio](https://github.com/haidood/scoop-chroma-audio)
+  * [chroma-audio-updater](https://github.com/haidood/scoop-chroma-audio/blob/main/bucket/chroma-audio-updater.json)
+  * [chroma27](https://github.com/haidood/scoop-chroma-audio/blob/main/bucket/chroma27.json)
+  * [chromamirror](https://github.com/haidood/scoop-chroma-audio/blob/main/bucket/chromamirror.json)
+  * [chromashave](https://github.com/haidood/scoop-chroma-audio/blob/main/bucket/chromashave.json)
+  * [chromatransientshaper](https://github.com/haidood/scoop-chroma-audio/blob/main/bucket/chromatransientshaper.json)
+  * [chromawidener](https://github.com/haidood/scoop-chroma-audio/blob/main/bucket/chromawidener.json)
+
