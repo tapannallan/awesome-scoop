@@ -1930,3 +1930,6 @@ A collection of awesome resource for the scoop package manager for windows
 [https://github.com/pgollangi/scoop-bucket](https://github.com/pgollangi/scoop-bucket)
   * [netselect](https://github.com/pgollangi/scoop-bucket/blob/master/netselect.json)
 
+[https://github.com/Mine-FNL/scoop-bucket](https://github.com/Mine-FNL/scoop-bucket)
+  * [skillmd-lint](https://github.com/Mine-FNL/scoop-bucket/blob/main/bucket/skillmd-lint.json)
+
